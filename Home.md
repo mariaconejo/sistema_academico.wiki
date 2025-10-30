@@ -9,4 +9,5 @@ _## Índice_
 * - [Guía de uso](guia-de-uso)
 * - [Estructura del código](estructura-del-codigo)
 * - [Contribuciones](contribuciones)
+* -[Ejemplo](Ejemplo)
 ![imagen](https://github.com/user-attachments/assets/65f16a84-8c7c-4694-9a2f-e7dce8fd8973)
